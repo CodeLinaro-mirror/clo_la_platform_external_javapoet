@@ -5,11 +5,12 @@ third_party {
     type: HOMEPAGE
     value: "https://github.com/square/javapoet"
   }
-  url {
-    type: GIT
+  identifier {
+    type: "Git"
     value: "https://github.com/square/javapoet.git"
+    version: "714e05ca60179285746604452324262b126dcb2d"
+    closest_version: "javapoet-1.13.0"
   }
-  version: "javapoet-1.13.0"
   license_type: NOTICE
   last_upgrade_date {
     year: 2020
